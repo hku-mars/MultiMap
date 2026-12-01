@@ -1,5 +1,4 @@
-// Root-voxel indexing adapted from hku-mars/VoxelMap (GPLv2).
-// Modified for MultiMap; last implementation revision in this snapshot: 2026-11-22.
+// Root-voxel indexing adapted from hku-mars/VoxelMap. Modified for MultiMap.
 
 #include "multi_map.hpp"
 

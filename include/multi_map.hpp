@@ -18,7 +18,7 @@
 namespace dalio {
 
 /**
- * @brief MultiMap (paper Sec. IV-D): the local map used for point-to-plane matching.
+ * @brief MultiMap: the local map used for point-to-plane matching.
  *
  * Points are inserted into cubic root voxels of edge voxel_size, stored in a hash map that keeps at most
  * kMaxRootVoxels voxels (the least recently used voxel is evicted and deleted). Each root voxel is refined

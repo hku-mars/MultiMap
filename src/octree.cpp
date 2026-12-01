@@ -1,5 +1,4 @@
-// Octree subdivision adapted from hku-mars/VoxelMap (GPLv2).
-// Modified for MultiMap; last implementation revision in this snapshot: 2026-11-23.
+// Octree subdivision adapted from hku-mars/VoxelMap. Modified for MultiMap.
 
 #include "octree.hpp"
 

@@ -1,5 +1,4 @@
-// Voxel key adapted from hku-mars/VoxelMap (GPLv2).
-// Modified for MultiMap; last revision in this snapshot: 2026-11-22.
+// Voxel key adapted from hku-mars/VoxelMap. Modified for MultiMap.
 
 /**
  * @file voxel_loc.hpp

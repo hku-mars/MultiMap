@@ -1,5 +1,4 @@
-// Octree structure adapted from hku-mars/VoxelMap (GPLv2).
-// Modified for MultiMap; last revision in this snapshot: 2026-11-23.
+// Octree structure adapted from hku-mars/VoxelMap. Modified for MultiMap.
 
 /**
  * @file octree.hpp
@@ -23,7 +22,7 @@ struct OctoTreeParams {
 };
 
 /**
- * @brief Octree node of MultiMap (paper Sec. IV-D).
+ * @brief Octree node of MultiMap.
  *
  * A node accumulates points until it holds more than layer_point_size[layer] of them and is then
  * initialized by a PCA planarity test on these points (eigenvalues l0 <= l1 <= l2 of their covariance):
